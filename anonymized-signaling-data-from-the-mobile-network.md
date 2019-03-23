@@ -34,7 +34,8 @@ CELL 	Time/Hr cluster count
 
 Depending on contractual obligations data of higher granularity is possible! ( Gender, Age, Overnights etc ).
 
-Depending on contractual obligations data of higher granularity is possible! ( Gender, Age, Overnights etc ).
+
+![QGIS_Trails](https://user-images.githubusercontent.com/37293282/54862550-02fd2880-4d3d-11e9-8a71-208da33125af.jpg)
 
 Conclusion:
 
