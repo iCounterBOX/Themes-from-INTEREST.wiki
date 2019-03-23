@@ -1,6 +1,6 @@
 (10 – 15 Min …or  a Workshop)
 
-Task: "relate" Cell-Scam-Data with OTHER Geo-Located Data ( e.g. Billboards (BB) )
+Task: "relate" Cell-Scan-Data with OTHER Geo-Located Data ( e.g. Billboards (BB) )
 
 Basically also with some math it is possible to detect those BB within the cell Polygones…but due to different !start-Points” of x1/y1  e.g. it would need some effort.. – so the layer based method in **QGIS** is really smart.
 
