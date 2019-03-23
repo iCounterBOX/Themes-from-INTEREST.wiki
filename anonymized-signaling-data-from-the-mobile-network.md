@@ -43,4 +43,4 @@ The Civil usage of this kind of data is absolutely ok and impact lots of chances
 BUT the Usage of this kind of Data by LAW enforcement ( our Government ) is CRITICAL. There is growing evidence that ( as so often ) the government is MISUSING this technology to control their citizens!
 Funkzellen-Abfrage..https://www.youtube.com/watch?v=W1ZvaVjU22A
 
-From my perspective this kind of technology need a wide and open Discussion. People need to KNOW the CHANCE and Benefits out of this  technology AND RISKS of miss usage ( e.g how our Government is doing ! )
+From my perspective this kind of technology need a wide and open Discussion. People need to KNOW the CHANCE and Benefits out of this  technology AND RISKS of misusage ( e.g how our Government is doing ! )
