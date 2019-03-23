@@ -1,3 +1,5 @@
+(30 Min v-Session or a complete Workshop)
+
 Prepare the **CELL-SCAN-Data** for some Numerical Model-Tests
 
 1.	Import RAW-CELL Data into MS SQL ( e.g..)
