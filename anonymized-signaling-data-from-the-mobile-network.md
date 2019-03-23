@@ -45,3 +45,6 @@ BUT the Usage of this kind of Data by LAW enforcement ( our Government ) is CRIT
 Funkzellen-Abfrage..https://www.youtube.com/watch?v=W1ZvaVjU22A
 
 From my perspective this kind of technology need a wide and open Discussion. People need to KNOW the CHANCE and Benefits out of this  technology AND RISKS of misusage ( e.g how our Government is doing ! )
+
+![BillBoardsl_Munich_Center_ZoomView](https://user-images.githubusercontent.com/37293282/54862620-b239ff80-4d3d-11e9-925e-0b748088c0e7.png)
+
