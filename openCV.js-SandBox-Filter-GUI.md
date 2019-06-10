@@ -1,4 +1,5 @@
-opencv_WebcamGUI 
+opencv_WebcamGUI ( still in Development )
+https://github.com/iCounterBOX/Themes-from-INTEREST/blob/master/EXAMPLES/opencv_WebcamGUI_CK1.html
 
 this app helps to understand the different openCV-Filters and how to combine them.
 All credits to this guy ( i found this codePen ): https://codepen.io/anon/pen/vwRQEQ
@@ -16,10 +17,11 @@ begin section i mofified..the menu only is able to set and change the filter-Par
 ![grafik](https://user-images.githubusercontent.com/37293282/59173105-992a3900-8b4b-11e9-9bcd-6bda8ec6aeb2.png)
 
 currently (yesterday) i have this motion-detector.test-method as a function.
-_// CK - special Filter UC - from GUI we take the Parameters ONLY!  _
-  _motionDetector_1();_
-  _frame1 = frame2.clone(); _
-  _vc.read(frame2);    _
+![grafik](https://user-images.githubusercontent.com/37293282/59173246-4ef58780-8b4c-11e9-81c4-3876c8d7c747.png)
 
+the "individual filter-routine" itself just place in the code:
+
+![grafik](https://user-images.githubusercontent.com/37293282/59173325-b3184b80-8b4c-11e9-9468-7e39d793dced.png)
+  
 
  
