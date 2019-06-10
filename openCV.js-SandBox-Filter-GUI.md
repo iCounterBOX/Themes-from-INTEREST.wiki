@@ -8,12 +8,13 @@ All credits to this guy ( i found this codePen ): https://codepen.io/anon/pen/vw
 
 I modified the original (codePen) in a way that we can "play" with different open-CV-filters..The original version modified the webcam-signal with only the selected filter from the menu ( e.g BLUR ) - this is very good just to run a specific filter on the cam-stream.
 
-What i need is some openCV filter combination - e.g. for some Motion-Detection. As a newbie in ML, openCV etc it is hard to combine the different filters and options what opencv is offering.
+What i need is some openCV filter combination - e.g. for some Motion-Detection. As a newbie in ML, openCV etc it is hard to combine the different filters and options what opencv.js is offering.
 Now i can run the cam with a specific filter combination and can change in realTime the Filter-Settings.
 
-This all R&D and in devel-State! How to adapt ..or modify:
+This all is R&D and in devel-State...so in case of further adapting ... debugger is our best friend! 
+How to adapt ..or modify:
 
-begin section i mofified..the menu only is able to set and change the filter-Parameters ( not calling individual filter any-more!!)
+begin section i modified..the menu only is able to set and change the filter-Parameters ( not calling individual filter any-more!!)
 ![grafik](https://user-images.githubusercontent.com/37293282/59173105-992a3900-8b4b-11e9-9bcd-6bda8ec6aeb2.png)
 
 currently (yesterday) i have this motion-detector.test-method as a function.
