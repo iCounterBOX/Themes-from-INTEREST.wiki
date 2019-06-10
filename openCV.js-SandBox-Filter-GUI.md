@@ -1,0 +1,25 @@
+opencv_WebcamGUI 
+
+this app helps to understand the different openCV-Filters and how to combine them.
+All credits to this guy ( i found this codePen ): https://codepen.io/anon/pen/vwRQEQ
+
+![grafik](https://user-images.githubusercontent.com/37293282/59172932-e3f78100-8b4a-11e9-8f27-354afb0f6628.png)
+
+I modified the original (codePen) in a way that we can "play" with different open-CV-filters..The original version modified the webcam-signal with only the selected filter from the menu ( e.g BLUR ) - this is very good just to run a specific filter on the cam-stream.
+
+What i need is some openCV filter combination - e.g. for some Motion-Detection. As a newbie in ML, openCV etc it is hard to combine the different filters and options what opencv is offering.
+Now i can run the cam with a specific filter combination and can change in realTime the Filter-Settings.
+
+This all R&D and in devel-State! How to adapt ..or modify:
+
+begin section i mofified..the menu only is able to set and change the filter-Parameters ( not calling individual filter any-more!!)
+![grafik](https://user-images.githubusercontent.com/37293282/59173105-992a3900-8b4b-11e9-9bcd-6bda8ec6aeb2.png)
+
+currently (yesterday) i have this motion-detector.test-method as a function.
+_// CK - special Filter UC - from GUI we take the Parameters ONLY!  _
+  _motionDetector_1();_
+  _frame1 = frame2.clone(); _
+  _vc.read(frame2);    _
+
+
+ 
