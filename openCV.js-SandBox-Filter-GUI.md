@@ -36,6 +36,17 @@ I took this example here and build from this the Method: BulletsInTarget();
 
 ![grafik](https://user-images.githubusercontent.com/37293282/59367088-b887b880-8d3b-11e9-9456-06b34d55844c.png)
 
+**Install/Setup**
+
+..just download opencv_WebcamGUI_Vx.html
+in the same folder copy the jslib folder
+can be started directly in a browser: e.g.::
+file:///D:/ALL_DEVEL/ALL_ThreeJS_OpenCV/openCV_VideoProcessing_GUI_CodePen/opencv_WebcamGUI_V4.html
+
+
+_comments with_   // CK   ... point to parts in the code where i made my adaptions
+
+
 
 
  
