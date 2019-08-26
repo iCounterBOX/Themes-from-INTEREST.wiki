@@ -9,7 +9,7 @@ Cars occupied with more than 1 Person ( optimum 4 ) should get allowed to use pr
 
 Either way - "things" like that will come and from a developers perspective we face fascinating technical challenges!
 
-**# Vehicle occupancy detection (VOD)**
+**# VEHICLE OCCUPANCY DETECTION (VOD)**
 
 In THIS experiment here we will use a Camera to detect if there is only 1 Person ( the Driver ) sitting in a car - or many.
 we will need_
@@ -25,12 +25,18 @@ we will need_
 Pro: The PRE-SELECTOR is working perfectly..is detecting CARS and is creating single images..
 Con: The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
- 
+**Remark:**
+VOD is under heavy development - so nothing is fix or final...time by time i will document here the progress, findings, deadEnds, issues,.. I am newbie in MachineLearning ( ML ) - appreciate any kind of technical contact or discussion on this.. 
 
 
+**CODE-Sources:**
 
+Base for the PRE-Selector is google TensorFlow (PY):  
+https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/camera.html
+openCV-FineTuning and Experiment:
+https://github.com/iCounterBOX/Themes-from-INTEREST/wiki/openCV.js-SandBox-Filter-GUI
 
-some thoughts...some links...topic-collection:
+**Smart-City / Brainstorming / Links:**
 
 https://www.etventure.de/blog/smart-city-blues-5-gruende-warum-viele-staedte-noch-nicht-schlau-sind/
 
