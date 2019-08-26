@@ -1,7 +1,7 @@
 Magenta Shift - How might we create smart solutions to cope with the increasing individual car traffic in our cities?”
 
 Some of the most urgent themes and topics in our huge City´s is TRAFFIC! Too many traffic and all the negative Side-Effects like Bad Air, fine-dust (Feinstaub), Accidents, Climate, Stress...etc.
-There are lots of different Ideas currently going around on how to solve this issue. In our Shift Hackathon we put ONE possible "Solution" on the table for a deeper view and to achieve.
+There are lots of different Ideas currently going around on how to solve this issue. In our Shift Hackathon we put ONE possible "Solution" on the table for a deeper view and analysis.
 
 **TAXI & BUS-Line for Carpool-Drivers ( Fahrgemeinschaften )**
 
