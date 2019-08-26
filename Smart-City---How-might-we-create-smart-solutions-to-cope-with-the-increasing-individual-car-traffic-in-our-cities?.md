@@ -14,10 +14,16 @@ Either way - "things" like that will come and from a developers perspective we f
 In THIS experiment here we will use a Camera to detect if there is only 1 Person ( the Driver ) sitting in a car - or many.
 we will need_
 * Camera - or Video-Source-Material with CAR-Trafic where we have "view" on people "sitting in the car"
+
 ![image](https://user-images.githubusercontent.com/37293282/63667299-87177880-c7d3-11e9-8140-bf0197eff78a.png)
-* A PRE-SELECTOR-MODEL-GENERATOR (Helper-Tool) ...using Tensorflow and Python to detect CAR´s in a video-stream. Once an object is detected as a CAR it is extracted and stored as a single image - This step will produce the Training-Material for the convolutional-Model in the next Step.
+
+* A PRE-SELECTOR-MODEL-GENERATOR (Helper-Tool) ...using TensorFlow and Python to detect CAR´s in a video-stream. Once an object is detected as a CAR it is extracted and stored as a single image - This step will produce the Training-Material for the convolutional-Model in the next Step.
 
 
+![image](https://user-images.githubusercontent.com/37293282/63667656-ede96180-c7d4-11e9-996d-fdb417cd9ec5.png)
+
+Pro: The PRE-SELECTOR is working perfectly..is detecting CARS and is creating single images..
+Con: The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
  
 
