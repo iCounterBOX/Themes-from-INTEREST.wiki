@@ -22,8 +22,9 @@ we will need_
 
 ![image](https://user-images.githubusercontent.com/37293282/63667656-ede96180-c7d4-11e9-996d-fdb417cd9ec5.png)
 
-Pro: The PRE-SELECTOR is working perfectly..is detecting CARS and is creating single images..
-Con: The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
+**Pro: The PRE-SELECTOR is working perfectly.**.is detecting CARS and is creating single images.
+
+**Con:** The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
 **Remark:**
 VOD is under heavy development - so nothing is fix or final...time by time i will document here the progress, findings, deadEnds, issues,.. I am newbie in MachineLearning ( ML ) - appreciate any kind of technical contact or discussion on this.. 
