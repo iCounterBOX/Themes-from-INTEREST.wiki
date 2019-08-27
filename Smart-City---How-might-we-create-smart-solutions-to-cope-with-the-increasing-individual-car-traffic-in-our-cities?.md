@@ -39,6 +39,9 @@ https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/camera
 openCV-FineTuning and Experiment:
 https://github.com/iCounterBOX/Themes-from-INTEREST/wiki/openCV.js-SandBox-Filter-GUI
 
+**THIS** - current version of PRE-SELECTOR: 
+https://github.com/iCounterBOX/Themes-from-INTEREST/tree/master/EXAMPLES/carOccupancyDetection
+
 **Smart-City / Brainstorming / Links:**
 
 https://www.etventure.de/blog/smart-city-blues-5-gruende-warum-viele-staedte-noch-nicht-schlau-sind/
