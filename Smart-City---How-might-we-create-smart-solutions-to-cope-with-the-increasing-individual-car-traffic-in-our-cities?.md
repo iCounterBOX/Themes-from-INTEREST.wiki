@@ -39,6 +39,10 @@ Pictures with 2 Persons in a car:
 
 ![image](https://user-images.githubusercontent.com/37293282/64100995-1a6d2280-cd6d-11e9-8ee0-b38eb412c8ee.png)
 
+First prediction...based on the model:
+
+![image](https://user-images.githubusercontent.com/37293282/64109291-6aed7b80-cd7f-11e9-94d5-8625c0e0be71.png)
+
 
 
 
