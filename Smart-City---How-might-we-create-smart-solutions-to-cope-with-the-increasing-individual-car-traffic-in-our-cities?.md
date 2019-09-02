@@ -28,6 +28,20 @@ we will need_
 
 **Con:** The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
+First Classifier (CNN - convolutional neural network):
+
+In the process described above we basically created the Training-Material  ( ONE / TWO ).
+Pictures with one Person in a car:
+![image](https://user-images.githubusercontent.com/37293282/64100899-e691fd00-cd6c-11e9-9fea-a1e0e06dae69.png)
+
+Pictures with 2 Persons in a car:
+![image](https://user-images.githubusercontent.com/37293282/64100995-1a6d2280-cd6d-11e9-8ee0-b38eb412c8ee.png)
+
+**ISSUE: **
+It is quite obvious that this is NOT a good "Material" for our goal (occupancy in car). Bad angle, too many car!, not specified to the windChield, etc - BUT just to check the basic functionality of the mechanics concerning, training, modeling etc is was better than nothing.
+
+
+
 **Remark:**
 VOD is under heavy development - so nothing is fix or final...time by time i will document here the progress, findings, deadEnds, issues,.. I am newbie in MachineLearning ( ML ) - appreciate any kind of technical contact or discussion on this.. 
 
