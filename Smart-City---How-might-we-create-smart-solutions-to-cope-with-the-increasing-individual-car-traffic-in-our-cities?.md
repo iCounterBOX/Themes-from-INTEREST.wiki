@@ -15,16 +15,21 @@ In THIS experiment here we will use a Camera to detect if there is only 1 Person
 we will need_
 * Camera - or Video-Source-Material with CAR-Trafic where we have "view" on people "sitting in the car"
 
-![image](https://user-images.githubusercontent.com/37293282/63667299-87177880-c7d3-11e9-8140-bf0197eff78a.png)
+# a_carOccupancy_PreSelector_Cars_V2.py
 
-* A PRE-SELECTOR-MODEL-GENERATOR (Helper-Tool) ...using TensorFlow and Python to detect CAR´s in a video-stream. Once an object is detected as a CAR it is extracted and stored as a single image - This step will produce the Training-Material for the convolutional-Model in the next Step.
+...using TensorFlow and Python to detect CAR´s in a video-stream. Once an object is detected as a CAR it is extracted and stored as a single image - This step will produce the Training-Material for the convolutional-Model in the next Step.
 
-
-
-![image](https://user-images.githubusercontent.com/37293282/63668650-f7c09400-c7d7-11e9-9b4c-025cef41a8fb.png)
+![image](https://user-images.githubusercontent.com/37293282/64146063-b9e8ee80-ce1b-11e9-885a-f3ef13b99533.png)
 
 
-**Pro: The PRE-SELECTOR is working perfectly.**.is detecting CARS and is creating single images.
+# b_carOccupancy_PreSelector_WindshieldFromCars_V1.py
+
+It is Extracting the windShiels from those (single)-CAR-Images. We can draw a rectangle on a (example) Car-Picture ( one from the extraction from step one ). This is then the region to crop our windshield.
+
+![image](https://user-images.githubusercontent.com/37293282/64146297-b86bf600-ce1c-11e9-8604-68cdcae19603.png)
+(once we presse "q" the app run and crop those regions and store the winshield-Pics in a folder)
+
+![image](https://user-images.githubusercontent.com/37293282/64146683-3086eb80-ce1e-11e9-845f-fe9510b4b68b.png)
 
 **Con:** The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
