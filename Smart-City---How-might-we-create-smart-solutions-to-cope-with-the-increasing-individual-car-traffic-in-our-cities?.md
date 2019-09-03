@@ -35,18 +35,10 @@ It is Extracting the windShiels from those (single)-CAR-Images. We can draw a re
 Now we have 1500 single  pics:
 
 ![image](https://user-images.githubusercontent.com/37293282/64147150-b6effd00-ce1f-11e9-8e95-8f54a20e302a.png)
+Unfortunately this Training material need now to get separated, splitted and stored in 2 Folders - ONE for ONE person in a car - other for TWO person in a car.
 
-
-
-
-
-
-**Con:** The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
-
-# First Classifier (CNN - convolutional neural network):
-
-In the process described above we basically created the Training-Material  ( ONE / TWO ).
-Pictures with one Person in a car:
+# c_carOccupancy_createCNNmodel_H5_V1.py
+Making the CNN - convolutional neural network ( H5 ). In the process described above we basically created the Training-Material  ( ONE / TWO ). Pictures with one Person in a car:
 
 ![image](https://user-images.githubusercontent.com/37293282/64100899-e691fd00-cd6c-11e9-9fea-a1e0e06dae69.png)
 
@@ -54,15 +46,10 @@ Pictures with 2 Persons in a car:
 
 ![image](https://user-images.githubusercontent.com/37293282/64100995-1a6d2280-cd6d-11e9-8ee0-b38eb412c8ee.png)
 
-First prediction...based on the model:
+# First prediction...based on the model:
 
 ![image](https://user-images.githubusercontent.com/37293282/64109291-6aed7b80-cd7f-11e9-94d5-8625c0e0be71.png)
 
-
-
-
-**ISSUE: **
-It is quite obvious that this is NOT a good "Material" for our goal (occupancy in car). Bad angle, too many car!, not specified to the windChield, etc - BUT just to check the basic functionality of the mechanics concerning, training, modeling etc is was better than nothing.
 
 
 
