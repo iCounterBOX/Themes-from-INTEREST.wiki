@@ -26,11 +26,20 @@ we will need_
 
 It is Extracting the windShiels from those (single)-CAR-Images. We can draw a rectangle on a (example) Car-Picture ( one from the extraction from step one ). This is then the region to crop our windshield.
 
-![image](https://user-images.githubusercontent.com/37293282/64146297-b86bf600-ce1c-11e9-8604-68cdcae19603.png)
+![image](https://user-images.githubusercontent.com/37293282/64146784-88bded80-ce1e-11e9-99c8-17c74ad3a7f2.png)
+
 (once we presse "q" the app run and crop those regions and store the winshield-Pics in a folder)
 
-
 ![image](https://user-images.githubusercontent.com/37293282/64146739-63c97a80-ce1e-11e9-9450-9126b2f12131.png)
+
+Now we have 1500 single  pics:
+
+![image](https://user-images.githubusercontent.com/37293282/64147150-b6effd00-ce1f-11e9-8e95-8f54a20e302a.png)
+
+
+
+
+
 
 **Con:** The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
