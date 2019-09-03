@@ -29,7 +29,8 @@ It is Extracting the windShiels from those (single)-CAR-Images. We can draw a re
 ![image](https://user-images.githubusercontent.com/37293282/64146297-b86bf600-ce1c-11e9-8604-68cdcae19603.png)
 (once we presse "q" the app run and crop those regions and store the winshield-Pics in a folder)
 
-![image](https://user-images.githubusercontent.com/37293282/64146683-3086eb80-ce1e-11e9-845f-fe9510b4b68b.png)
+
+![image](https://user-images.githubusercontent.com/37293282/64146739-63c97a80-ce1e-11e9-9450-9126b2f12131.png)
 
 **Con:** The mp4-Video (from youtube)  is not optimal! The Cam-angel is not good..we need a perspective like "Car-Speed-Distance-Cam" - in  a next step we will try with Action-Cam to produce better Training-Material.
 
