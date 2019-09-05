@@ -49,9 +49,11 @@ Pictures with 2 Persons in a car:
 
 **d_carOccupancy_pedictionTest_against_OurNewModel_V1.py**
 
-..ASAP...
+![image](https://user-images.githubusercontent.com/37293282/64322615-34a03e00-cfc3-11e9-8dd3-a923780a54c4.png)
 
 
+**Conclusion:**
+Step a to d ( the py-apps ) provide us a very basic example on how to classify Images, create a Keras-CNN-Model and finally predict (e.g. Cars ) out from a video-stream what the system "Learned". For the moment and for my first learning fine!
 
 
 **Remark:**
