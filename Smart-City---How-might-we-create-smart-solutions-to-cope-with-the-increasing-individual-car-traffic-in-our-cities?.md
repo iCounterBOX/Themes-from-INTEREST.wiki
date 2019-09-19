@@ -47,7 +47,7 @@ Pictures with 2 Persons in a car:
 
 ![image](https://user-images.githubusercontent.com/37293282/64100995-1a6d2280-cd6d-11e9-8ee0-b38eb412c8ee.png)
 
-**d_carOccupancy_pedictionTest_against_OurNewModel_V1.py**
+**d_carOccupancy_predictionTest_against_OurNewModel_V1.py**
 
 ![image](https://user-images.githubusercontent.com/37293282/64322615-34a03e00-cfc3-11e9-8dd3-a923780a54c4.png)
 
